@@ -36,7 +36,7 @@ Conway törvénye itt is érvényesül. Ha egy közös szolgáltatás -- példá
 
 ### Az Agile Manifesztó és a Scrum ellentmondásai
 
-Az agilis szoftverfejlesztés (Agile software development) a 80-as évek végéről, a Chrysler bérszámfejtő rendszerének (CCC) projektjéből nőtt ki. A CCC projekt bebukott, soha nem került élesbe. Megalkotói szerint a menedzsment tehetett róla; a menedzsment és több dolgozó szerint viszont a termék használhatatlan volt. A használhatóság és az Agile tehát nem mindig vannak jó viszonyban egymással.
+Az agilis szoftverfejlesztés (Agile software development) a 80-as évekből, a Chrysler bérszámfejtő rendszerének (CCC) projektjéből nőtt ki. A CCC projekt bebukott, soha nem került élesbe. Megalkotói szerint a menedzsment tehetett róla; a menedzsment és több dolgozó szerint viszont a termék használhatatlan volt. A használhatóság és az Agile tehát nem mindig vannak jó viszonyban egymással.
 
 Az Agile Manifesztó (Agile Manifesto) négy értéket fogalmaz meg:
 
