@@ -59,7 +59,7 @@ A stakeholder perszónáknál felírjuk mindazoknak az embereknek a perszónáit
 
 Ezeknek felírjuk a perszónáit: mik az érdekeik, mik a céljaik, milyen félelmeik vannak, milyen hátterük van, milyen eddigi tapasztalatuk van -- mindaz, ami befolyásolhatja a viselkedésüket.
 
-> **Tipp:** A stakeholder perszónát nagyon bizalmasan kezeld, és ne nagyon oszd meg senkivel. Hogy miért, azt az érveléstechnikáról szóló fejezetben részletezzük.
+> **Tipp:** A stakeholder perszónát nagyon bizalmasan kezeld, és ne nagyon oszd meg senkivel. Hogy miért, azt a 2. fejezetben részletezzük.
 
 ### Először az egyén, utána az általánosítás
 

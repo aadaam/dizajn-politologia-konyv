@@ -82,7 +82,7 @@ Vannak dimenziók, amelyek mentén egy szervezet értékrendje tipikusan meghat�
 
 **Emberek vagy feladatok.** Mind a kettő fontos lehet, de döntsük el, melyik az elsődleges. Melyik funkciói a szervezetnek a fontosabbak? Ez nyilvánvalóan attól is függ, mi hozza a bevételt.
 
-> **A gyakorlatból:** Ezeket az értékrendbeli dimenziókat érdemes vizsgálni egy együtt dolgozó csoporton belül. Hogy az egyes csoportok hogyan beszélnek egymással, arról pedig már Conway törvénye szól -- a szervezeti struktúra és a kommunikációs minták tükröződnek a termékben.
+> **A gyakorlatból:** Ezeket az értékrendbeli dimenziókat érdemes vizsgálni egy együtt dolgozó csoporton belül. Hogy az egyes csoportok hogyan beszélnek egymással, arról pedig már Conway törvénye szól (lásd a 6. fejezetet) -- a szervezeti struktúra és a kommunikációs minták tükröződnek a termékben.
 
 ## Összefoglalás
 
