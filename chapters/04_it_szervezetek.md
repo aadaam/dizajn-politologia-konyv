@@ -1,6 +1,6 @@
 # 4. Informatikai szervezetek és a dizájner szerepei
 
-Az előző fejezetben a tárgyalás művészetét jártuk körbe -- hogyan képviseld az érdekeidet, hogyan érvelj, hogyan találj közös nevezőt. De a tárgyalás mindig valamilyen szervezeti környezetben történik. Ahhoz, hogy hatékonyan navigálj ebben a környezetben, ismered kell az informatikai szervezetek felépítését, a szerepeket és azokat az értékrendszereket, amelyek a döntéseket meghatározzák. Ebben a fejezetben ezeket járjuk körbe.
+Az előző fejezetben a tárgyalás művészetét jártuk körbe -- hogyan képviseld az érdekeidet, hogyan érvelj, hogyan találj közös nevezőt. De a tárgyalás mindig valamilyen szervezeti környezetben történik. Ahhoz, hogy hatékonyan navigálj ebben a környezetben, ismerned kell az informatikai szervezetek felépítését, a szerepeket és azokat az értékrendszereket, amelyek a döntéseket meghatározzák. Ebben a fejezetben ezeket járjuk körbe.
 
 ## Miért foglalkozzunk a szervezetekkel?
 
@@ -20,7 +20,7 @@ Kezdjük veled. Mi a te szereped a szervezetedben? Ennek az egyik forrása a mun
 
 A UX-es szerepét általánosan az úgynevezett UX érettségi modellekkel (UX maturity model) szokták ábrázolni. De sokkal hasznosabb, ha egy teljesen más modellből indulunk ki. A Pónya Judit-féle modell eredetileg nem pontosan erre készült, de kitűnően alkalmazható annak megértésére, milyen mélységben veszel részt a tervezésben.
 
-A modell lényege, hogy felülről lefelé haladva megállapíthatod, meddig terjed a te hatáskörök a szervezetben:
+A modell lényege, hogy felülről lefelé haladva megállapíthatod, meddig terjed a te hatásköröd a szervezetben:
 
 - **Grafikai tervezés:** Abban mindenki egyetért, hogy ezt dizájner végzi.
 - **Felülettervezés, navigáció:** Jó esetben ezt is hagyják a dizájnernek -- bár nagy rendszereknél nagyon sokszor nem engedik a navigációs rendszert felülírni.

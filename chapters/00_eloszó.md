@@ -32,6 +32,6 @@ A politika csoportos döntéshozatal oszthatatlan, közös erőforrásokról -- 
 
 ## Ellenőrző kérdések
 
-- Mi a politika, és miért nem kizárólag pártpolitikát értünk alatta?
-- Miért oszthatatlan erőforrás a dizájn?
-- Mi a különbség a kompromisszum és a mindenki számára elfogadható kreatív megoldás között?
+1. Mi a politika, és miért nem kizárólag pártpolitikát értünk alatta?
+2. Miért oszthatatlan erőforrás a dizájn?
+3. Mi a különbség a kompromisszum és a mindenki számára elfogadható kreatív megoldás között?

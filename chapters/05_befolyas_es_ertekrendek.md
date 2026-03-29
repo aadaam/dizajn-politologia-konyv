@@ -72,7 +72,7 @@ Fontos különbséget tenni aközött, amit egy szervezet mond magáról, és ak
 
 Vannak dimenziók, amelyek mentén egy szervezet értékrendje tipikusan meghatározható. Érdemes ezeket végigvenni, amikor egy szervezetet vizsgálsz.
 
-**Emberekhez való viszony.** Érdekel-e a szervezetet, hogyan gondolkodnak a külső érintettek (stakeholderek) -- a felhasználók, az ügyfelek? Érdekel-e, hogy az egyes emberek a szervezeten belül hogyan éreznek? Fontos-e a fairség, a tolerancia, a tisztelet? Érdekel-e a csapat, a együttműködés (kollaboráció)?
+**Emberekhez való viszony.** Érdekel-e a szervezetet, hogyan gondolkodnak a külső érintettek (stakeholderek) -- a felhasználók, az ügyfelek? Érdekel-e, hogy az egyes emberek a szervezeten belül hogyan éreznek? Fontos-e a fairség, a tolerancia, a tisztelet? Érdekel-e a csapat, az együttműködés (kollaboráció)?
 
 **Termékminőség.** Érdekelnek-e a részletek? Fontos-e a funkcionalitás, a stabilitás? Mennyire fontos az innováció, és mennyire agresszív a szervezet a piacon?
 
@@ -90,6 +90,6 @@ A szervezeti döntések mögött mindig ott áll a formális hierarchián túl e
 
 ## Ellenőrző kérdések
 
-1. Mi a különbség a formális döntéshozó és az informális befolyásoli hierarchia között, és miért fontos ezt figyelembe venni tárgyalási helyzeteknél?
+1. Mi a különbség a formális döntéshozó és az informális befolyásolói hierarchia között, és miért fontos ezt figyelembe venni tárgyalási helyzeteknél?
 2. Sorold fel a delegálás hét bizalmi szintjét, és adj egy-egy példát arra, milyen szerepkörben jellemző az első, a negyedik és a hetedik szint!
 3. Milyen dimenziók mentén vizsgálhatod egy szervezet valódi értékrendjét, és miért nem elég az, amit a szervezet magáról mond?

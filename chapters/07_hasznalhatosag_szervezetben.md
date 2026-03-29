@@ -96,6 +96,6 @@ Végigmentünk azon az úton, amely a politika alapfogalmaitól a szervezeti val
 
 ## Ellenőrző kérdések
 
-- Milyen három dimenzió mentén mérhető a használhatóság az ISO 9241-11 szerint, és hogyan alkalmazhatod ezeket egy szervezeten belüli dizájnjavaslat „eladásához"?
-- Miért nem működnek a szinkron politikai taktikák (például Chris Voss módszerei) aszinkron, távmunkás környezetben?
-- Hogyan teremthetsz informális politikai lehetőségeket egy távmunkás csapatban?
+1. Milyen három dimenzió mentén mérhető a használhatóság az ISO 9241-11 szerint, és hogyan alkalmazhatod ezeket egy szervezeten belüli dizájnjavaslat „eladásához"?
+2. Miért nem működnek a szinkron politikai taktikák (például Chris Voss módszerei) aszinkron, távmunkás környezetben?
+3. Hogyan teremthetsz informális politikai lehetőségeket egy távmunkás csapatban?

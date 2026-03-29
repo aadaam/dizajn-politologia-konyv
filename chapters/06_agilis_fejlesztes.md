@@ -65,7 +65,7 @@ Nézzük végig az Agile alapelveit, és vessük össze a valósággal:
 
 **„A face-to-face beszélgetés a leghatékonyabb információátadás."** -- Nem igaz általánosan. Nagyon az információtól függ: rengeteg információ van, amelyet hatékonyan írásban lehet átadni. Információja válogatja, hogy egyesével, csapatszinten, élőben vagy írásban érdemes megosztani.
 
-**„A legjobb architektúrák, követelmények és tervek az önszerveződő csapatokból jönnek."** -- Nem igaz. 1994 óta a CHAOS Report (Chaos Report) azt mutatja, hogy a működő követelmények és tervek elsődleges mérőszáma a felhasználókkal -- nem ügyfelekkel, felhasználókkal -- való interakció gyakorisága és sűrűsége.
+**„A legjobb architektúrák, követelmények és tervek az önszerveződő csapatokból jönnek."** -- Nem igaz. 1994 óta a CHAOS Report azt mutatja, hogy a működő követelmények és tervek elsődleges mérőszáma a felhasználókkal -- nem ügyfelekkel, felhasználókkal -- való interakció gyakorisága és sűrűsége.
 
 ### Az ember nem gomba
 
@@ -77,7 +77,7 @@ Az antropológia egyik elsődleges szabálya, hogy az emberi szervezetek -- az e
 
 ## Mitől sikeres egy projekt valójában? A CHAOS Report
 
-Ha nem az agilitástól lesz sikeres egy projekt, akkor mitől? 1994 óta minden évben (vagy kijelölt években) elkészül a CHAOS Report (Chaos Report) jelentés, amely a szoftverprojektek sikerét és kudarcát vizsgálja tudományos módszerekkel.
+Ha nem az agilitástól lesz sikeres egy projekt, akkor mitől? 1994 óta minden évben (vagy kijelölt években) elkészül a CHAOS Report jelentés, amely a szoftverprojektek sikerét és kudarcát vizsgálja tudományos módszerekkel.
 
 ### A kudarc okai
 
@@ -154,7 +154,7 @@ Az agilis fejlesztés messze nem az az egyszerű „csodamódszer", amilyennek s
 
 ## Ellenőrző kérdések
 
-- Mi Conway törvénye, és hogyan befolyásolja egy szoftver felépítését?
-- Miért mondhatjuk, hogy az Agile Manifesztó elvei és a Scrum gyakorlata ellentmondásban vannak egymással?
-- A CHAOS Report szerint melyek a projektkudarc legfontosabb okai, és hogyan segíthet a UX ezek megelőzésében?
-- Miért nem elég a „működő szoftver" mint sikerességi mérce, és mi a szerepe a döntési késleltetésnek a projektek sikerében?
+1. Mi Conway törvénye, és hogyan befolyásolja egy szoftver felépítését?
+2. Miért mondhatjuk, hogy az Agile Manifesztó elvei és a Scrum gyakorlata ellentmondásban vannak egymással?
+3. A CHAOS Report szerint melyek a projektkudarc legfontosabb okai, és hogyan segíthet a UX ezek megelőzésében?
+4. Miért nem elég a „működő szoftver" mint sikerességi mérce, és mi a szerepe a döntési késleltetésnek a projektek sikerében?
